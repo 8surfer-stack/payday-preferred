@@ -1,0 +1,11 @@
+test_01_empty_history_and_missing_records (__main__.Acceptance.test_01_empty_history_and_missing_records) ... ok
+test_02_missing_rules (__main__.Acceptance.test_02_missing_rules) ... ok
+test_03_income_validation (__main__.Acceptance.test_03_income_validation) ... ok
+test_04_rules_validation_and_preview (__main__.Acceptance.test_04_rules_validation_and_preview) ... ok
+test_05_rounding (__main__.Acceptance.test_05_rounding) ... ok
+test_06_simulation_and_history (__main__.Acceptance.test_06_simulation_and_history) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 3.645s
+
+OK

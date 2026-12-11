@@ -1,0 +1,4 @@
+baseURL = 'https://example.invalid/'
+languageCode = 'en-us'
+title = 'Payday Preferred | Stage 2 Tutorial'
+disableKinds = ['taxonomy', 'term', 'RSS', 'sitemap']

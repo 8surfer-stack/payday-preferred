@@ -1,7 +1,7 @@
 # HW4 Stage 2 Plan
 
 **Project:** Payday Preferred (Option 1)  
-**Part 3 deadline:** December 10, 2026, per the tentative course schedule. Confirm the time on Canvas.
+**Part 3 deadline:** December 10, 2026 at 11:59 p.m. 
 
 ## Part 3 submission
 
@@ -22,3 +22,10 @@ I installed Laravel Framework 12.73.0 on my Mac and ran it in Docker using the s
 | Try the approved Laravel/MySQL setup and verify a health endpoint through NGINX | Nov 24 | TBD | Record setup commands and a reproducible startup result. |
 | Port the Stage 1 API contract to Laravel and verify it against MySQL | Dec 2 | TBD | Preserve status codes, rounding, duplicate-transfer handling, and history. |
 | Run the shared acceptance tests on a clean database and publish evidence | Dec 7 | TBD | Save results and update the tutorial, README, and Stage 1 versus Stage 2 comparison. |
+
+
+## December 9 working update
+
+- Nov. 21: the Laravel starter migrations ran. That did not verify the full application or its Nginx health endpoint.
+- Dec. 9: the Laravel API and database models were added in the working copy. The shared tests passed twice with fresh SQLite files. See [actual test output](../tests/results/stage2.md).
+- Dec. 10: Prepared the Stage 2 code, test evidence, and comparison for GitHub. The MySQL/Nginx setup still needs a full test, and the Canvas submission date is not recorded here.

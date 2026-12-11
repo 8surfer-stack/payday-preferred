@@ -1,0 +1,3 @@
+GET /api/transactions/1 after restarting Laravel with the same SQLite file
+{"batch_id":1,"income_id":1,"total_cents":10001,"entries":[{"label":"checking","amount_cents":5001},{"label":"savings","amount_cents":3000},{"label":"investment","amount_cents":2000}],"simulated":true}
+Saved batch matched the original response byte for byte.

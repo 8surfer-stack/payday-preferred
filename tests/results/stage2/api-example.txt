@@ -1,0 +1,32 @@
+GET /health
+HTTP 200
+{"project":"Payday Preferred","php":"8.4.28","database_connected":true}
+
+GET /api/transactions
+HTTP 200
+{"batches":[]}
+
+PUT /api/allocation-rules
+{"destinations":[{"label":"checking","percentage":50},{"label":"savings","percentage":30},{"label":"investment","percentage":20}]}
+HTTP 200
+{"destinations":[{"label":"checking","percentage":50},{"label":"savings","percentage":30},{"label":"investment","percentage":20}]}
+
+POST /api/incomes
+{"amount_cents":10001,"description":"Rounding test"}
+HTTP 201
+{"id":1,"amount_cents":10001,"description":"Rounding test"}
+
+POST /api/distributions/preview
+{"income_id":1}
+HTTP 200
+{"entries":[{"label":"checking","amount_cents":5001},{"label":"savings","amount_cents":3000},{"label":"investment","amount_cents":2000}],"total_cents":10001}
+
+POST /api/transfers/simulate
+{"income_id":1}
+HTTP 401
+{"error":"unauthorized"}
+
+GET /api/transactions
+HTTP 200
+{"batches":[]}
+
