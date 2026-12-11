@@ -5,7 +5,7 @@ Payday Preferred splits a paycheck using percentages I set. It records simulated
 | Version | Run guide | Evidence |
 |---|---|---|
 | Stage 1: PHP/MySQL | [Stage 1 tutorial](presentation/stage1-tutorial.md) ([PDF](presentation/stage1-tutorial.pdf)) | [Stage 1 results](tests/results/stage1.md) |
-| Stage 2: Laravel | [Stage 2 tutorial](presentation/stage2-docs/content/_index.md) | [Stage 2 results](tests/results/stage2.md) |
+| Stage 2: Laravel | [Stage 2 tutorial](https://8surfer-stack.github.io/payday-preferred/) ([source](presentation/stage2-docs/content/_index.md)) | [Stage 2 results](tests/results/stage2.md) |
 
 **HW4 Part 3 reviewers:** Start with Stage 2 below. Stage 1 is kept for comparison.
 
